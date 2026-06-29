@@ -1,0 +1,15 @@
+{
+  "name": "magpie",
+  "owner": { "name": "Jezweb", "url": "https://jezweb.com.au" },
+  "metadata": {
+    "description": "Magpie — free website audit + paid SEO tools, over MCP."
+  },
+  "plugins": [
+    {
+      "name": "magpie",
+      "source": "./plugins/magpie",
+      "description": "Free single-page website audit (score, Core Web Vitals, SEO, security, WordPress) plus Pro rank tracking and competitor keyword-gap. Hosted MCP server.",
+      "version": "0.2.0"
+    }
+  ]
+}

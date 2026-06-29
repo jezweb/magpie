@@ -1,0 +1,10 @@
+{
+  "name": "magpie",
+  "description": "Magpie website intelligence over a hosted MCP server. Free: a single-page audit covering overall score, Core Web Vitals, on-page SEO, security headers, robots/sitemap, and WordPress-aware findings. Pro: rank tracking (Google positions and movement over time) and competitor keyword-gap analysis.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Jezweb",
+    "email": "jeremy@jezweb.net",
+    "url": "https://jezweb.com.au"
+  }
+}

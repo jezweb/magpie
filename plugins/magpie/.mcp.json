@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "magpie": {
+      "type": "http",
+      "url": "https://mcp.magpied.au/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MAGPIE_API_KEY}"
+      }
+    }
+  }
+}
